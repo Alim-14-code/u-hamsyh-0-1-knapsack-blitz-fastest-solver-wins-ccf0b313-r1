@@ -1,0 +1,1 @@
+Build R1 for the make.fun competition "0/1 Knapsack Blitz: Fastest Solver Wins" (slug u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313): a fast exact Python 3.13 stdlib-only 0/1 knapsack solver.
